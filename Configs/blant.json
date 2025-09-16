@@ -9,6 +9,7 @@
     "range": 4.0,
     "fov": 90,
     "weapons-only": false,
+    "allow-tools": false,
     "bot-check": true,
     "teams": true
   },
@@ -55,6 +56,7 @@
     "min-cps": 15,
     "max-cps": 17,
     "block-hit": true,
+    "block-hit-ticks": 1.5,
     "weapons-only": false,
     "allow-tools": false,
     "break-blocks": true
@@ -88,18 +90,18 @@
   },
   "BedNuker": {
     "toggled": true,
-    "key": 0,
+    "key": 48,
     "hidden": false,
     "mode": "LEGIT",
     "range": 5.0,
     "speed": 30,
     "ground-spoof": false,
-    "ignore-velocity": false,
+    "ignore-velocity": "DELAY",
     "surroundings": true,
     "tool-check": true,
     "whitelist": true,
     "swing": true,
-    "move-fix": "STRICT",
+    "move-fix": "SILENT",
     "show-target": "DEFAULT",
     "show-progress": "DEFAULT"
   },
@@ -161,18 +163,18 @@
     "key": 0,
     "hidden": false,
     "min-delay": 1,
-    "max-delay": 2,
+    "max-delay": 1,
     "open-delay": 1,
-    "auto-close": false,
+    "auto-close": true,
     "name-check": true,
     "skip-trash": true
   },
   "Eagle": {
     "toggled": true,
     "key": 0,
-    "hidden": false,
-    "min-delay": 1,
-    "max-delay": 1,
+    "hidden": true,
+    "min-delay": 0,
+    "max-delay": 0,
     "direction-check": true,
     "pitch-check": true,
     "blocks-only": true
@@ -222,7 +224,7 @@
     "toggled": true,
     "key": 0,
     "hidden": true,
-    "color": "CUSTOM1",
+    "color": "CHROMA",
     "color-speed": 1.0,
     "color-saturation": 100,
     "color-brightness": 100,
@@ -263,18 +265,18 @@
     "max-delay": 2,
     "open-delay": 1,
     "auto-armor": true,
-    "drop-trash": false,
+    "drop-trash": true,
     "sword-slot": 1,
     "pickaxe-slot": 3,
-    "shovel-slot": 4,
-    "axe-slot": 5,
-    "blocks-slot": 2,
+    "shovel-slot": 0,
+    "axe-slot": 0,
+    "blocks-slot": 7,
     "blocks": 128
   },
   "InvWalk": {
     "toggled": true,
     "key": 0,
-    "hidden": false,
+    "hidden": true,
     "mode": "HYPIXEL"
   },
   "ItemESP": {
@@ -313,14 +315,15 @@
     "mode": "SWITCH",
     "sort": "HEALTH",
     "auto-block": "HYPIXEL",
-    "auto-block-require-press": false,
+    "auto-block-require-press": true,
+    "auto-block-aps": 10.0,
     "auto-block-range": 6.0,
     "swing-range": 3.0,
     "attack-range": 3.0,
     "fov": 360,
     "min-aps": 10,
     "max-aps": 10,
-    "switch-delay": 150,
+    "switch-delay": 75,
     "rotations": "SILENT",
     "move-fix": "SILENT",
     "smoothing": 5,
@@ -342,13 +345,17 @@
     "show-target": "NONE",
     "debug-log": "NONE"
   },
-  "LegitSpeed": {
-    "toggled": false,
+  "LagRange": {
+    "toggled": true,
     "key": 0,
     "hidden": false,
-    "speed0-multiplier": 1.03,
-    "speed1-multiplier": 1.21,
-    "speed2-multiplier": 1.45
+    "delay": 250,
+    "range": 10.0,
+    "weapons-only": true,
+    "allow-tools": false,
+    "bot-check": true,
+    "teams": true,
+    "show-position": "NONE"
   },
   "LightningTracker": {
     "toggled": false,
@@ -423,7 +430,7 @@
   "NoJumpDelay": {
     "toggled": true,
     "key": 0,
-    "hidden": false,
+    "hidden": true,
     "delay": 1
   },
   "NoRotate": {
@@ -474,21 +481,21 @@
     "ground-motion": 100,
     "air-motion": 100,
     "speed-motion": 100,
-    "tower": "NONE",
-    "tower-speed": 1.0,
-    "keep-y": "NONE",
+    "tower": "TELLY",
+    "keep-y": "TELLY",
     "keep-y-on-press": true,
-    "multi-place": false,
+    "multi-place": true,
     "safe-walk": false,
     "swing": true,
+    "item-spoof": false,
     "block-counter": true
   },
   "Spammer": {
     "toggled": false,
-    "key": 0,
+    "key": 25,
     "hidden": false,
-    "text": "/housing random",
-    "delay": 2.7,
+    "text": ".c l sniping",
+    "delay": 0.0,
     "random": 0
   },
   "Speed": {
@@ -497,15 +504,13 @@
     "hidden": false,
     "multiplier": 1.0,
     "friction": 1.0,
-    "strafe": 0,
-    "damage-boost": false,
-    "hurt-check": true
+    "strafe": 0
   },
   "SpeedMine": {
     "toggled": true,
     "key": 0,
     "hidden": false,
-    "speed": 30,
+    "speed": 42,
     "delay": 0
   },
   "Sprint": {
@@ -566,11 +571,13 @@
     "pearls": true
   },
   "Velocity": {
-    "toggled": false,
+    "toggled": true,
     "key": 19,
     "hidden": false,
     "mode": "DELAY",
-    "chance": 100,
+    "delay-ticks": 3,
+    "delay-chance": 100,
+    "chance": 50,
     "horizontal": 100,
     "vertical": 100,
     "explosions-horizontal": 100,
@@ -582,6 +589,13 @@
     "toggled": true,
     "key": 0,
     "hidden": false
+  },
+  "WTap": {
+    "toggled": false,
+    "key": 0,
+    "hidden": false,
+    "delay": 5.5,
+    "duration": 1.5
   },
   "Xray": {
     "toggled": false,
