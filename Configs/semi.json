@@ -9,6 +9,7 @@
     "range": 4.0,
     "fov": 90,
     "weapons-only": false,
+    "allow-tools": false,
     "bot-check": true,
     "teams": true
   },
@@ -20,9 +21,9 @@
     "nausea": true
   },
   "AntiFireball": {
-    "toggled": true,
-    "key": 0,
-    "hidden": true,
+    "toggled": false,
+    "key": 24,
+    "hidden": false,
     "range": 5.0,
     "fov": 360,
     "rotations": true,
@@ -54,7 +55,8 @@
     "hidden": true,
     "min-cps": 15,
     "max-cps": 17,
-    "block-hit": true,
+    "block-hit": false,
+    "block-hit-ticks": 1.5,
     "weapons-only": false,
     "allow-tools": false,
     "break-blocks": true
@@ -68,15 +70,15 @@
     "regen-check": false
   },
   "AutoTool": {
-    "toggled": true,
+    "toggled": false,
     "key": 0,
     "hidden": true,
     "delay": 0,
     "switch-back": true,
-    "sneak-only": false
+    "sneak-only": true
   },
   "BedESP": {
-    "toggled": false,
+    "toggled": true,
     "key": 0,
     "hidden": true,
     "mode": "DEFAULT",
@@ -94,7 +96,7 @@
     "range": 5.5,
     "speed": 20,
     "ground-spoof": false,
-    "ignore-velocity": false,
+    "ignore-velocity": "NONE",
     "surroundings": true,
     "tool-check": true,
     "whitelist": true,
@@ -133,7 +135,7 @@
     "ticks": 30
   },
   "Chams": {
-    "toggled": true,
+    "toggled": false,
     "key": 0,
     "hidden": true,
     "players": true,
@@ -171,8 +173,8 @@
     "toggled": false,
     "key": 0,
     "hidden": false,
-    "min-delay": 1,
-    "max-delay": 1,
+    "min-delay": 0,
+    "max-delay": 0,
     "direction-check": true,
     "pitch-check": true,
     "blocks-only": true
@@ -275,10 +277,10 @@
     "toggled": true,
     "key": 0,
     "hidden": false,
-    "mode": "HYPIXEL"
+    "mode": "LEGIT"
   },
   "ItemESP": {
-    "toggled": true,
+    "toggled": false,
     "key": 0,
     "hidden": true,
     "opacity": 25,
@@ -312,20 +314,21 @@
     "hidden": false,
     "mode": "SINGLE",
     "sort": "HEALTH",
-    "auto-block": "HYPIXEL",
+    "auto-block": "LEGIT",
     "auto-block-require-press": true,
-    "auto-block-range": 6.0,
-    "swing-range": 3.5,
+    "auto-block-aps": 10.0,
+    "auto-block-range": 7.0,
+    "swing-range": 4.0,
     "attack-range": 3.0,
     "fov": 360,
     "min-aps": 10,
     "max-aps": 10,
-    "switch-delay": 150,
+    "switch-delay": 75,
     "rotations": "SILENT",
     "move-fix": "SILENT",
     "smoothing": 47,
     "angle-step": 130,
-    "through-walls": true,
+    "through-walls": false,
     "require-press": false,
     "allow-mining": true,
     "weapons-only": true,
@@ -342,13 +345,17 @@
     "show-target": "NONE",
     "debug-log": "NONE"
   },
-  "LegitSpeed": {
+  "LagRange": {
     "toggled": false,
     "key": 0,
     "hidden": false,
-    "speed0-multiplier": 1.03,
-    "speed1-multiplier": 1.21,
-    "speed2-multiplier": 1.45
+    "delay": 150,
+    "range": 10.0,
+    "weapons-only": true,
+    "allow-tools": false,
+    "bot-check": true,
+    "teams": true,
+    "show-position": "NONE"
   },
   "LightningTracker": {
     "toggled": false,
@@ -405,7 +412,7 @@
     "toggled": false,
     "key": 0,
     "hidden": false,
-    "mode": "HYPIXEL",
+    "mode": "PACKET",
     "distance": 3.0,
     "delay": 0
   },
@@ -466,7 +473,7 @@
   },
   "Scaffold": {
     "toggled": false,
-    "key": 46,
+    "key": 0,
     "hidden": false,
     "rotations": "DEFAULT",
     "move-fix": "SILENT",
@@ -475,19 +482,19 @@
     "air-motion": 100,
     "speed-motion": 100,
     "tower": "NONE",
-    "tower-speed": 1.0,
     "keep-y": "NONE",
     "keep-y-on-press": false,
     "multi-place": false,
     "safe-walk": false,
     "swing": true,
+    "item-spoof": false,
     "block-counter": true
   },
   "Spammer": {
     "toggled": false,
     "key": 25,
     "hidden": false,
-    "text": ".c l closet",
+    "text": ".c l antisnipemain",
     "delay": 0.0,
     "random": 0
   },
@@ -497,9 +504,7 @@
     "hidden": false,
     "multiplier": 1.0,
     "friction": 1.0,
-    "strafe": 0,
-    "damage-boost": false,
-    "hurt-check": true
+    "strafe": 0
   },
   "SpeedMine": {
     "toggled": true,
@@ -570,7 +575,9 @@
     "key": 19,
     "hidden": false,
     "mode": "DELAY",
-    "chance": 100,
+    "delay-ticks": 3,
+    "delay-chance": 100,
+    "chance": 30,
     "horizontal": 100,
     "vertical": 100,
     "explosions-horizontal": 100,
@@ -582,6 +589,13 @@
     "toggled": true,
     "key": 0,
     "hidden": false
+  },
+  "WTap": {
+    "toggled": false,
+    "key": 0,
+    "hidden": false,
+    "delay": 5.5,
+    "duration": 1.5
   },
   "Xray": {
     "toggled": false,
