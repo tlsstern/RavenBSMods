@@ -70,10 +70,10 @@
     "regen-check": false
   },
   "AutoTool": {
-    "toggled": false,
+    "toggled": true,
     "key": 0,
     "hidden": true,
-    "delay": 0,
+    "delay": 67,
     "switch-back": true,
     "sneak-only": true
   },
@@ -135,7 +135,7 @@
     "ticks": 30
   },
   "Chams": {
-    "toggled": false,
+    "toggled": true,
     "key": 0,
     "hidden": true,
     "players": true,
@@ -170,7 +170,7 @@
     "skip-trash": true
   },
   "Eagle": {
-    "toggled": false,
+    "toggled": true,
     "key": 0,
     "hidden": false,
     "min-delay": 0,
@@ -280,7 +280,7 @@
     "mode": "LEGIT"
   },
   "ItemESP": {
-    "toggled": false,
+    "toggled": true,
     "key": 0,
     "hidden": true,
     "opacity": 25,
