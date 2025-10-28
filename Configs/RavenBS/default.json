@@ -82,17 +82,17 @@
     },
     {
       "name": "Anticheat",
-      "enabled": false,
+      "enabled": true,
       "hidden": false,
       "keybind": 0,
       "Flag interval": 20.0,
       "Add cheaters as enemy": false,
       "Auto report": false,
-      "Ignore teammates": false,
+      "Ignore teammates": true,
       "Only atlas suspect": false,
       "Should ping": true,
       "Autoblock": true,
-      "NoFall": true,
+      "NoFall": false,
       "NoSlow": true,
       "Scaffold": true,
       "Legit scaffold": true
@@ -135,12 +135,13 @@
       "enabled": false,
       "hidden": false,
       "keybind": 0,
-      "Frame delay": 8.0,
-      "Min place delay": 60.0,
+      "Mode": 0.0,
+      "Frame delay": 0.0,
+      "Min place delay": 25.0,
       "Disable if LMB down": false,
       "RMB required": true,
       "Fast place on jump": true,
-      "Pitch check": false
+      "Pitch check": true
     },
     {
       "name": "AutoRequeue",
@@ -172,7 +173,7 @@
     },
     {
       "name": "AutoWho",
-      "enabled": false,
+      "enabled": true,
       "hidden": false,
       "keybind": 0,
       "Artificial": false,
@@ -182,7 +183,7 @@
     },
     {
       "name": "Bed Wars",
-      "enabled": false,
+      "enabled": true,
       "hidden": false,
       "keybind": 0,
       "Whitelist own bed": true,
@@ -397,7 +398,7 @@
       "enabled": false,
       "hidden": false,
       "keybind": 0,
-      "Packet delay": 0.0
+      "Packet delay": 660.0
     },
     {
       "name": "FastFall",
@@ -441,11 +442,11 @@
       "enabled": false,
       "hidden": false,
       "keybind": 0,
-      "Fly": 0.0,
+      "Fly": 3.0,
       "Horizontal speed": 2.0,
       "Vertical speed": 2.0,
-      "Show BPS": false,
-      "Stop motion": false
+      "Show BPS": true,
+      "Stop motion": true
     },
     {
       "name": "Freecam",
@@ -472,17 +473,17 @@
       "minigames": "5.0,105.0,false",
       "fun": "5.0,125.0,false",
       "other": "5.0,145.0,false",
-      "client": "5.0,165.0,false",
-      "profiles": "5.0,185.0,false",
-      "scripts": "5.0,205.0,false",
+      "client": "25.0,168.0,false",
+      "profiles": "194.0,197.0,true",
+      "scripts": "5.0,205.0,true",
       "Gui scale": 1.0,
       "Background blur": 0.0,
       "Scroll speed": 50.0,
-      "Dark background": true,
+      "Dark background": false,
       "Limit to screen": false,
       "Rainbow outlines": true,
-      "Remove player model": false,
-      "Remove watermark": false
+      "Remove player model": true,
+      "Remove watermark": true
     },
     {
       "name": "HUD",
@@ -584,7 +585,7 @@
       "hidden": false,
       "keybind": 0,
       "APS": 16.0,
-      "Autoblock": 0.0,
+      "Autoblock": 6.0,
       "FOV": 360.0,
       "Range (attack)": 3.0,
       "Range (swing)": 3.3,
@@ -599,30 +600,30 @@
       "Attack mobs": false,
       "Disable in inventory": true,
       "Disable while blocking": false,
-      "Disable while mining": false,
+      "Disable while mining": true,
       "Hit through blocks": true,
       "Ignore teammates": true,
       "Manual block": false,
-      "Prioritize enemies": false,
+      "Prioritize enemies": true,
       "Require mouse down": false,
       "Silent swing while blocking": false,
-      "Weapon only": false
+      "Weapon only": true
     },
     {
       "name": "LagRange",
       "enabled": false,
       "hidden": false,
       "keybind": 0,
-      "Latency": 300.0,
-      "Activation Distance": 7.0,
+      "Latency": 250.0,
+      "Activation Distance": 6.0,
       "Hurttime": 2.0,
-      "Show initial position": true,
+      "Show initial position": false,
       "Ignore teammates": false,
       "Weapon only": false
     },
     {
       "name": "Latency Alerts",
-      "enabled": false,
+      "enabled": true,
       "hidden": false,
       "keybind": 0,
       "Alert interval": 3.0,
@@ -639,11 +640,12 @@
       "Only while velocity enabled": false,
       "Disable key": 57,
       "Horizontal boost": 1.7,
-      "Vertical motion": 0.0,
+      "Vertical motion": 0.2,
       "Motion decay": 43.0,
       "Allow strafe": false,
       "Invert yaw": true,
       "Stop movement": false,
+      "Jump": false,
       "Hide explosion": false,
       "Spoof item": false,
       "Silent swing": false,
@@ -756,6 +758,8 @@
       "Disable sword": false,
       "Disable bow": false,
       "Disable potions": false,
+      "Sword only while autoblock": false,
+      "Slow on blink release": false,
       "Sword only": false
     },
     {
@@ -824,16 +828,16 @@
       "keybind": 0,
       "Motion": 1.0,
       "Blocks only": true,
-      "Disable on forward": false,
+      "Disable on forward": true,
       "Pitch check": false,
-      "Legit": false,
-      "Edge offset": 0.0,
+      "Legit": true,
+      "Edge offset": 0.3,
       "Unsneak delay": 50.0,
       "Sneak on jump": 50.0,
       "Sneak key pressed": false,
-      "Holding blocks": false,
-      "RMB down": false,
-      "Looking down": false
+      "Holding blocks": true,
+      "RMB down": true,
+      "Looking down": true
     },
     {
       "name": "Scaffold",
@@ -846,13 +850,13 @@
       "Sprint mode": 0.0,
       "Prioritize sprint with speed": false,
       "§eFloat §rfirst jump speed": 100.0,
-      "Fast scaffold": 0.0,
-      "Multi-place": 0.0,
+      "Fast scaffold": 5.0,
+      "Multi-place": 1.0,
       "Auto swap": true,
       "Fast on RMB": true,
-      "Highlight blocks": true,
-      "Jump facing forward": false,
-      "Safewalk": true,
+      "Highlight blocks": false,
+      "Jump facing forward": true,
+      "Safewalk": false,
       "Show block count": true,
       "Silent swing": false
     },
@@ -866,7 +870,7 @@
       "Set chat as inventory": false,
       "Rotate body": true,
       "Full body": false,
-      "Movement fix": false,
+      "Movement fix": true,
       "Random yaw factor": 1.0,
       "Load gui state": false,
       "Send message on enable": true,
@@ -875,10 +879,10 @@
     },
     {
       "name": "Shaders",
-      "enabled": false,
+      "enabled": true,
       "hidden": false,
       "keybind": 0,
-      "Shader": 0.0
+      "Shader": 6.0
     },
     {
       "name": "Sky Wars",
@@ -1021,9 +1025,9 @@
     },
     {
       "name": "Tower",
-      "Tower Move": 0.0,
-      "Speed": 3.0,
-      "Vertical Tower": 0.0,
+      "Tower Move": 8.0,
+      "Speed": 0.5,
+      "Vertical Tower": 5.0,
       "Extra block delay": 0.0,
       "Slowed speed": 0.0,
       "Slowed ticks": 1.0,
@@ -1063,10 +1067,12 @@
     },
     {
       "name": "Velocity",
-      "enabled": false,
+      "enabled": true,
       "hidden": false,
       "keybind": 0,
-      "Mode": 0.0,
+      "Mode": 3.0,
+      "Delay Timeout": 400.0,
+      "Release on ground": false,
       "Horizontal": 0.0,
       "Vertical": 0.0,
       "Vertical Motion Limit": 1.0,
@@ -1075,8 +1081,9 @@
       "Vertical (Explosions)": 0.0,
       "Maximum speed for extra boost": 0.0,
       "Extra speed boost multiplier": 0.0,
-      "Chance": 100.0,
+      "Chance": 80.0,
       "Only while attacking": false,
+      "Only while swinging": false,
       "Only while targeting": false,
       "Disable while holding S": false,
       "00 while not targeting": false,
@@ -1087,12 +1094,11 @@
       "Require mouse down": false,
       "Require moving forward": false,
       "Require aim": false,
-      "Delay": false,
       "Disable in lobby": false
     },
     {
       "name": "View Packets",
-      "enabled": false,
+      "enabled": true,
       "hidden": false,
       "keybind": 0,
       "Include cancelled": true,
@@ -1148,6 +1154,37 @@
       "Obsidian": true,
       "Redstone": true,
       "Spawner": true
+    },
+    {
+      "name": "sc-LegitScaffold",
+      "enabled": true,
+      "hidden": false,
+      "keybind": 0,
+      "Edge offset": 0.3,
+      "Unsneak delay": 50.0,
+      "Sneak on jump": 75.0,
+      "Sneak key pressed": false,
+      "Holding blocks": true,
+      "Looking down": true,
+      "Not moving forward": true
+    },
+    {
+      "name": "sc-nickbot",
+      "enabled": false,
+      "hidden": false,
+      "keybind": 0,
+      "Nick Interval": 15.0,
+      "Reset Interval": 0.0,
+      "Vowel Repeaters": true,
+      "4 Letters": true,
+      "N Word": true
+    },
+    {
+      "name": "sc-Denicker",
+      "enabled": true,
+      "hidden": false,
+      "keybind": 0,
+      "Show failed denicks": true
     }
   ]
 }

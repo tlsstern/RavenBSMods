@@ -316,7 +316,7 @@
     "sort": "HEALTH",
     "auto-block": "HYPIXEL",
     "auto-block-require-press": true,
-    "auto-block-aps": 10.0,
+    "auto-block-aps": 7.0,
     "auto-block-range": 6.0,
     "swing-range": 3.5,
     "attack-range": 3.0,
