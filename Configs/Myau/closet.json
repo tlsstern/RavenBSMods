@@ -2,13 +2,15 @@
   "AimAssist": {
     "toggled": false,
     "key": 0,
-    "hidden": true,
-    "horizontal-speed": 1.0,
-    "vertical-speed": 1.0,
+    "hidden": false,
+    "horizontal-speed": 3.0,
+    "vertical-speed": 0.0,
     "smoothing": 50,
-    "range": 4.0,
+    "range": 4.5,
     "fov": 90,
-    "weapons-only": false,
+    "require-press": true,
+    "allow-mining": true,
+    "weapons-only": true,
     "allow-tools": false,
     "bot-check": true,
     "teams": true
@@ -16,7 +18,7 @@
   "AntiDebuff": {
     "toggled": true,
     "key": 0,
-    "hidden": false,
+    "hidden": true,
     "blindness": true,
     "nausea": true
   },
@@ -47,17 +49,19 @@
     "key": 0,
     "hidden": false,
     "mode": "BLINK",
-    "distance": 4.5
+    "distance": 5.0
   },
   "AutoClicker": {
     "toggled": true,
     "key": 0,
-    "hidden": true,
+    "hidden": false,
     "min-cps": 15,
     "max-cps": 17,
-    "block-hit": true,
-    "block-hit-ticks": 1.5,
-    "weapons-only": false,
+    "block-hit": false,
+    "block-hit-hold": 1.5,
+    "block-hit-delay": 0.0,
+    "block-hit-hurt-time": 6,
+    "weapons-only": true,
     "allow-tools": false,
     "break-blocks": true
   },
@@ -72,10 +76,10 @@
   "AutoTool": {
     "toggled": false,
     "key": 0,
-    "hidden": true,
+    "hidden": false,
     "delay": 0,
     "switch-back": true,
-    "sneak-only": false
+    "sneak-only": true
   },
   "BedESP": {
     "toggled": true,
@@ -93,15 +97,15 @@
     "key": 0,
     "hidden": false,
     "mode": "LEGIT",
-    "range": 5.0,
-    "speed": 20,
+    "range": 4.5,
+    "speed": 0,
     "ground-spoof": false,
     "ignore-velocity": "NONE",
     "surroundings": true,
     "tool-check": true,
     "whitelist": true,
     "swing": true,
-    "move-fix": "STRICT",
+    "move-fix": "SILENT",
     "show-target": "DEFAULT",
     "show-progress": "DEFAULT"
   },
@@ -132,12 +136,12 @@
     "key": 0,
     "hidden": false,
     "mode": "DEFAULT",
-    "ticks": 30
+    "ticks": 200
   },
   "Chams": {
     "toggled": false,
     "key": 0,
-    "hidden": true,
+    "hidden": false,
     "players": true,
     "friends": true,
     "enemies": true,
@@ -170,11 +174,13 @@
     "skip-trash": true
   },
   "Eagle": {
-    "toggled": false,
+    "toggled": true,
     "key": 0,
     "hidden": false,
     "min-delay": 0,
-    "max-delay": 0,
+    "max-delay": 1,
+    "offset": 85,
+    "align": false,
     "direction-check": true,
     "pitch-check": true,
     "blocks-only": true
@@ -184,7 +190,7 @@
     "key": 0,
     "hidden": false,
     "mode": "3D",
-    "color": "TEAMS",
+    "color": "DEFAULT",
     "health-bar": "NONE",
     "players": true,
     "friends": true,
@@ -220,31 +226,38 @@
     "team-only": true,
     "ignore-weapons": false
   },
+  "HitSelect": {
+    "toggled": false,
+    "key": 0,
+    "hidden": false,
+    "hurt-time": 4,
+    "swing": true
+  },
   "HUD": {
-    "toggled": true,
+    "toggled": false,
     "key": 0,
     "hidden": true,
     "color": "CUSTOM1",
     "color-speed": 1.0,
-    "color-saturation": 100,
+    "color-saturation": 50,
     "color-brightness": 100,
-    "custom-color-1": "BE29EC",
-    "custom-color-2": "D896FF",
-    "custom-color-3": "EFBBFF",
-    "position-x": "RIGHT",
+    "custom-color-1": "FFFFFF",
+    "custom-color-2": "FFFFFF",
+    "custom-color-3": "FFFFFF",
+    "position-x": "LEFT",
     "position-y": "TOP",
-    "offset-x": 0,
-    "offset-y": 0,
+    "offset-x": 2,
+    "offset-y": 2,
     "scale": 1.0,
-    "background": 0,
+    "background": 25,
     "bar": true,
     "shadow": true,
     "suffixes": true,
-    "lower-case": true,
+    "lower-case": false,
     "chat-outline": true,
     "blink-timer": true,
     "toggle-sounds": true,
-    "toggle-alerts": false
+    "toggle-alerts": true
   },
   "Indicators": {
     "toggled": false,
@@ -252,7 +265,7 @@
     "hidden": true,
     "scale": 1.0,
     "offset": 50.0,
-    "direction-check": false,
+    "direction-check": true,
     "fireballs": true,
     "pearls": true,
     "arrows": true
@@ -276,13 +289,13 @@
   "InvWalk": {
     "toggled": true,
     "key": 0,
-    "hidden": false,
-    "mode": "LEGIT"
+    "hidden": true,
+    "mode": "HYPIXEL"
   },
   "ItemESP": {
     "toggled": false,
     "key": 0,
-    "hidden": true,
+    "hidden": false,
     "opacity": 25,
     "outline": false,
     "item-count": true,
@@ -309,16 +322,19 @@
     "reach-only": false
   },
   "KillAura": {
-    "toggled": false,
+    "toggled": true,
     "key": 0,
     "hidden": false,
-    "mode": "SWITCH",
-    "sort": "HEALTH",
-    "auto-block": "HYPIXEL",
-    "auto-block-require-press": false,
-    "auto-block-aps": 10.0,
-    "auto-block-range": 6.0,
-    "swing-range": 4.0,
+    "mode": "SINGLE",
+    "sort": "DISTANCE",
+    "auto-block": "LEGIT",
+    "auto-block-require-press": true,
+    "auto-block-no-slow": false,
+    "auto-block-hold": 1.5,
+    "auto-block-delay": 0.0,
+    "auto-block-hurt-time": 6,
+    "auto-block-range": 3.5,
+    "swing-range": 3.5,
     "attack-range": 3.0,
     "fov": 360,
     "min-aps": 10,
@@ -326,9 +342,9 @@
     "switch-delay": 150,
     "rotations": "SILENT",
     "move-fix": "SILENT",
-    "smoothing": 5,
-    "angle-step": 180,
-    "through-walls": true,
+    "smoothing": 35,
+    "angle-step": 90,
+    "through-walls": false,
     "require-press": false,
     "allow-mining": true,
     "weapons-only": true,
@@ -339,8 +355,8 @@
     "bosses": false,
     "mobs": false,
     "animals": false,
-    "golems": true,
-    "silverfish": true,
+    "golems": false,
+    "silverfish": false,
     "teams": true,
     "show-target": "NONE",
     "debug-log": "NONE"
@@ -349,7 +365,7 @@
     "toggled": false,
     "key": 0,
     "hidden": false,
-    "delay": 150,
+    "delay": 100,
     "range": 10.0,
     "weapons-only": true,
     "allow-tools": false,
@@ -367,12 +383,12 @@
     "key": 0,
     "hidden": false,
     "mode": "FIREBALL",
-    "motion": 2.75,
-    "speed-motion": 2.5,
+    "motion": 1.0,
+    "speed-motion": 1.0,
     "strafe": 0
   },
   "MCF": {
-    "toggled": true,
+    "toggled": false,
     "key": 0,
     "hidden": true
   },
@@ -380,9 +396,9 @@
     "toggled": true,
     "key": 0,
     "hidden": true,
-    "scale": 0.5,
+    "scale": 0.7,
     "auto-scale": true,
-    "background": 0,
+    "background": 20,
     "shadow": true,
     "distance": "NONE",
     "health": "HEARTS",
@@ -404,7 +420,7 @@
     "toggled": false,
     "key": 0,
     "hidden": true,
-    "name": "You",
+    "name": "Lava",
     "scoreboard": true,
     "level": true
   },
@@ -417,7 +433,7 @@
     "delay": 0
   },
   "NoHitDelay": {
-    "toggled": true,
+    "toggled": false,
     "key": 0,
     "hidden": true
   },
@@ -431,7 +447,7 @@
     "toggled": false,
     "key": 0,
     "hidden": false,
-    "delay": 1
+    "delay": 3
   },
   "NoRotate": {
     "toggled": false,
@@ -443,13 +459,13 @@
     "key": 0,
     "hidden": false,
     "sword-mode": "VANILLA",
-    "sword-motion": 100,
+    "sword-motion": 20,
     "sword-sprint": true,
     "food-mode": "NONE",
-    "food-motion": 100,
+    "food-motion": 20,
     "food-sprint": true,
     "bow-mode": "NONE",
-    "bow-motion": 100,
+    "bow-motion": 20,
     "bow-sprint": true
   },
   "Reach": {
@@ -463,8 +479,8 @@
     "toggled": false,
     "key": 0,
     "hidden": false,
-    "motion": 0.95,
-    "speed-motion": 0.85,
+    "motion": 1.0,
+    "speed-motion": 1.0,
     "air": false,
     "direction-check": true,
     "pitch-check": true,
@@ -475,17 +491,17 @@
     "toggled": false,
     "key": 0,
     "hidden": false,
-    "rotations": "DEFAULT",
+    "rotations": "BACKWARDS",
     "move-fix": "SILENT",
     "sprint": "NONE",
     "ground-motion": 100,
     "air-motion": 100,
     "speed-motion": 100,
-    "tower": "TELLY",
-    "keep-y": "TELLY",
+    "tower": "NONE",
+    "keep-y": "NONE",
     "keep-y-on-press": false,
-    "multi-place": false,
-    "safe-walk": false,
+    "multi-place": true,
+    "safe-walk": true,
     "swing": true,
     "item-spoof": false,
     "block-counter": true
@@ -494,7 +510,7 @@
     "toggled": false,
     "key": 25,
     "hidden": false,
-    "text": ".c l semi",
+    "text": ".c load closet_stealing",
     "delay": 0.0,
     "random": 0
   },
@@ -507,11 +523,12 @@
     "strafe": 0
   },
   "SpeedMine": {
-    "toggled": true,
-    "key": 0,
+    "toggled": false,
+    "key": 47,
     "hidden": false,
-    "speed": 25,
-    "delay": 0
+    "speed": 20,
+    "delay": 0,
+    "chance": 100
   },
   "Sprint": {
     "toggled": true,
@@ -548,6 +565,13 @@
     "speed-only": true,
     "show-target": "DEFAULT"
   },
+  "Timer": {
+    "toggled": false,
+    "key": 0,
+    "hidden": false,
+    "mode": "HYPIXEL",
+    "speed": 0.02
+  },
   "Tracers": {
     "toggled": false,
     "key": 0,
@@ -572,13 +596,13 @@
   },
   "Velocity": {
     "toggled": false,
-    "key": 19,
+    "key": 0,
     "hidden": false,
-    "mode": "DELAY",
+    "mode": "VANILLA",
     "delay-ticks": 3,
     "delay-chance": 100,
-    "chance": 25,
-    "horizontal": 100,
+    "chance": 100,
+    "horizontal": 0,
     "vertical": 100,
     "explosions-horizontal": 100,
     "explosions-vertical": 100,
@@ -588,14 +612,15 @@
   "ViewClip": {
     "toggled": true,
     "key": 0,
-    "hidden": false
+    "hidden": true
   },
   "WTap": {
     "toggled": false,
     "key": 0,
     "hidden": false,
     "delay": 5.5,
-    "duration": 1.5
+    "duration": 1.5,
+    "chance": 100
   },
   "Xray": {
     "toggled": false,
