@@ -1,62 +1,61 @@
-# Minecraft Forge & Modding Guide
+# Minecraft 1.8.9 Forge & Modding Guide
 
-This guide provides step-by-step instructions for installing Minecraft Forge and adding mods to enhance your Minecraft experience.
+Step-by-step instructions for installing Forge 1.8.9 and setting up the mods and configs from this repo on Windows.
 
 ## Table of Contents
-1.  Installing Minecraft Forge
-    * Requirements
-    * Installation Steps
-    * Verifying the Installation
-2.  Adding Mods to Forge
-    * Finding and Downloading Mods
-    * Locating Your `mods` Folder
-    * Installing the Mods
-3.  Tips
+1. [Requirements](#1-requirements)
+2. [Install Minecraft Forge 1.8.9](#2-install-minecraft-forge-189)
+3. [Install the Mods](#3-install-the-mods)
+4. [Configs & Tips](#4-configs--tips)
 
 ---
 
-## 1. Installing Minecraft Forge
+## 1. Requirements
 
-Forge is a mod-loading tool that allows you to play Minecraft with custom modifications.
-
-### Requirements
-* You need to run the vanilla version of Minecraft you intend to mod **at least once** before installing Forge. For example, if you want to install Forge for Minecraft 1.8.9, you must first launch Minecraft 1.8.9 from the launcher.
-
-### Installation Steps
-1.  **Download Forge:** Go to the official [Minecraft Forge download page](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.8.9.html).
-2.  **Download Installer:** On the main page, you will see two versions: "Download Latest" and "Download Recommended". It is advised to use the **"Recommended"** version for better stability. Click the **"Installer"** button.
-4.  **Run the Installer:** Locate the downloaded `.jar` file and open it. If you cannot open it, you may need to install or update [Java 8](https://www.java.com/download/).
-5.  **Install Client:** A Forge installer window will appear. Ensure that **"Install client"** is selected and the file path points to your default `.minecraft` directory. Click **"OK"**.
-
-### Verifying the Installation
-1.  Open the **Minecraft Launcher**.
-2.  Go to the **"Installations"** tab.
-3.  You should see a new installation profile for Forge. If not, create a new one and select the Forge version from the "Version" dropdown menu.
+* **Minecraft 1.8.9 (vanilla) launched at least once:** Open the Minecraft Launcher, create/select a **1.8.9** installation, launch it to the title screen, then close it. Forge needs those vanilla files before installing.
+* **Java 8 (64-bit):** Minecraft 1.8.9 and Forge 1.8.9 **only work on Java 8** (Java 17 / Java 21 will not work).
+  * The official Minecraft Launcher bundles Java 8 for playing 1.8.9, **but you still need Java 8 (64-bit) installed on Windows** to run the Forge `.jar` installer (and if you use a third-party launcher like Prism or MultiMC).
+  * Recommended download: [Eclipse Temurin 8 (64-bit Windows MSI)](https://adoptium.net/temurin/releases/?version=8&os=windows&arch=x64). If you use [java.com](https://www.java.com/download/), make sure to pick the **Windows Offline (64-bit)** installer instead of the default 32-bit download.
 
 ---
 
-## 2. Adding Mods to Forge
+## 2. Install Minecraft Forge 1.8.9
 
-Once Forge is installed, you can add mods.
+1. **Download Forge:** Open the [Minecraft Forge 1.8.9 download page](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.8.9.html).
+2. **Pick Recommended:** Under **Download Recommended** (`11.15.1.2318`), click **Installer**. On the ad page, wait 5 seconds and click **Skip** in the top-right corner to download the `.jar` file.
+3. **Run the Installer:** Double-click the downloaded `forge-1.8.9-...-installer.jar` file.
+   * *If it won't open (or opens in WinRAR/7-Zip):* Run `java -jar <installer-file>.jar` in Command Prompt/PowerShell, or run [Jarfix](https://johann.loefflmann.net/en/software/jarfix/index.html) to re-associate `.jar` files with Java 8.
+4. **Install Client:** Make sure **Install client** is selected and the path points to your default `.minecraft` folder, then click **OK**.
 
-### Downloading Mods
+### Verify the Installation
+1. Open the **Minecraft Launcher** and go to the **Installations** tab.
+2. Confirm a **1.8.9-forge** profile exists. If not, click **New installation** and select `release 1.8.9-forge...` from the **Version** dropdown.
+3. Launch it once so Forge creates the `mods` folder, then close the game.
 
-### Download the Mods from the Mods folder in the GitHub Repo
-Forge automatically creates a `mods` folder inside your `.minecraft` directory upon its first launch.
-
-* **Windows:** Press `Win + R`, type `%appdata%\.minecraft`, and press Enter.
-
-If you have run Forge at least once, you will see a folder named **`mods`** (If not create one).
-
-### Installing the Mods
-1.  Take the mods `.jar` you downloaded.
-2.  Drag and drop them directly into the **`mods`** folder.
 ---
 
-## 3. Tips
-* **Rebinding of the GUIs** Clicker RShift to open GUIs and if possible rebind them. Do this until everything has its own button RShift and then ESC should open Raven
-* **Configs and Scripts**
-  * **Windows:** Press `Win + R`, type `%appdata%\.minecraft\keystrokes`, and press Enter.
-  * You can use public configs from Raven BS V2 [Discord server](https://discord.gg/VvjdSCgyEb)
-* **AutoGG** Press `Win + R`, type `%appdata%\.minecraft\config`, and press Enter. There locate the Utils config file and change the `AutoGG=GG` to `AutoGG= ` Test with `1st - Lava `
-* **ViaForge** Is patched
+## 3. Install the Mods
+
+1. **Download the mods from this repo:**
+   * Grab the `.jar` files from the [`Mods/`](./Mods) folder (click **Code → Download ZIP** at the top of the repo and extract it, or download individual files).
+2. **Open your `.minecraft` folder:**
+   * Press `Win + R`, type `%appdata%\.minecraft`, and press `Enter`.
+   * Open the `mods` folder (create one named `mods` if it does not exist).
+3. **Copy the mods in:**
+   * Move the downloaded `.jar` files directly into `%appdata%\.minecraft\mods`.
+4. **Launch** the Forge 1.8.9 profile from the Minecraft Launcher.
+
+---
+
+## 4. Configs & Tips
+
+* **Included configs & settings guide:** Pre-made configs for Myau, Raven BS, and MeowTils are in [`Configs/`](./Configs). See [`Configs/README.md`](./Configs/README.md) for Myau/Raven settings and ban tips.
+* **Rebinding GUIs:** Press `RShift` to open the mod GUIs and rebind each one so every mod has its own key. If two GUIs overlap on `RShift`, press `RShift` then `Esc` to reach Raven.
+* **Raven BS configs & scripts:**
+  * Press `Win + R`, type `%appdata%\.minecraft\keystrokes`, and press `Enter`.
+  * Public configs are available on the [Raven BS V2 Discord server](https://discord.gg/VvjdSCgyEb).
+* **AutoGG:**
+  * Press `Win + R`, type `%appdata%\.minecraft\config`, and press `Enter`.
+  * Open the Utils config file and change `AutoGG=GG` to `AutoGG= ` (a trailing space). Test with `1st - Lava `.
+* **ViaForge:** Patched (do not use).
+
